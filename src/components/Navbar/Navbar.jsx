@@ -1,13 +1,9 @@
-import { use, useContext } from 'react';
+import { NavLink } from "react-router";
 
-import React from 'react';
-import { Link } from 'react-router';
-import ThemeToggle from '../ThemeToggle/ThemeToggle';
-import { CardContex } from '../Layout/RootLayout';
-import { NavLink } from 'react-router';
+
 const Navbar = () => {
 
-const [card,setCard] = useContext(CardContex)
+
 
     return (
       <div className="navbar bg-base-100 shadow-sm">
@@ -34,90 +30,33 @@ const [card,setCard] = useContext(CardContex)
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <ul className="p-2">
-                  <li>
-                    <NavLink
-                      className={({ isActive }) => {
-                        isActive ? "bg-red-200" : "bg-amber-50";
-                      }}
-                      to="/"
-                    >
-                      Home
-                    </NavLink>
-                  </li>
-
-                  <li>
-                    <NavLink
-                      className={({ isActive }) => {
-                        isActive ? "bg-red-200" : "bg-amber-50";
-                      }}
-                      to="/"
-                    >
-                      lenth : {card.length}
-                    </NavLink>
-                  </li>
-
-                  <li>
-                    <NavLink
-                      className={({ isActive }) => {
-                        isActive ? "bg-red-200" : "bg-amber-50";
-                      }}
-                      to="/contract"
-                    >
-                      Contract
-                    </NavLink>
-                  </li>
-                  <li>
-                    <NavLink to="/about">About</NavLink>
-                  </li>
-                </ul>
-              </li>
+              <NavLink to="/home">
+                <a>Home</a>
+              </NavLink>
+              <NavLink to="/products">
+                <li>
+                  <a>Products</a>
+                </li>
+              </NavLink>
+              <NavLink to="/whistlist">
+                <a>Whistlist</a>
+              </NavLink>
             </ul>
           </div>
           <a className="btn btn-ghost text-xl">daisyUI</a>
         </div>
-        <div className="navbar-center ">
-          <ul className="menu menu-horizontal px-1">
-            <li>
-              <NavLink
-                className={({ isActive }) => {
-                  isActive ? "bg-red-200" : "bg-amber-50";
-                }}
-                to="/"
-              >
-                Home
-              </NavLink>
-            </li>
+        <div className="navbar-center  lg:flex">
+          <ul className="menu menu-horizontal px-1 space-x-2">
+            <NavLink className="ml-1" to="/home">
+              <a>Home</a>
+            </NavLink>
+            <NavLink to="/products">
+              <a>Products</a>
+            </NavLink>
 
-            <li>
-              <NavLink
-                className={({ isActive }) =>  isActive ? "bg-red-200" : "bg-amber-50"
-                
-                }
-                to="/"
-              >
-                lenth : {card.length}
-              </NavLink>
-            </li>
-
-            <li>
-              <NavLink
-                className={({ isActive }) => {
-                  isActive ? "bg-red-200" : "bg-amber-50";
-                }}
-                to="/contract"
-              >
-                Contract
-              </NavLink>
-            </li>
-            <li>
-              <Link to="/about">About</Link>
-            </li>
-
-            <div className="mt-2">
-              <ThemeToggle></ThemeToggle>
-            </div>
+            <NavLink to="/whistlist">
+              <a>Whistlist</a>
+            </NavLink>
           </ul>
         </div>
         <div className="navbar-end">

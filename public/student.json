@@ -1,0 +1,29 @@
+[
+  {
+    "id": 101,
+    "name": "Rahim Khan",
+    "marks": {
+      "math": 85,
+      "english": 78,
+      "economics": 92
+    }
+  },
+  {
+    "id": 102,
+    "name": "Shanta Akter",
+    "marks": {
+      "math": 75,
+      "english": 88,
+      "economics": 81
+    }
+  },
+  {
+    "id": 103,
+    "name": "Karim Hossain",
+    "marks": {
+      "math": 90,
+      "english": 80,
+      "economics": 77
+    }
+  }
+]

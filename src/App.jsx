@@ -1,36 +1,11 @@
+import React from 'react';
 
-
-import { useLoaderData } from "react-router";
-import './App.css'
-import Navbar from './components/Navbar/Navbar';
-
-import Footer from './components/Footer/Footer';
-import PlanCard from './components/PlantCard/PlanCard';
-
-
-
-// const userPromise = axios.get("https://openapi.programming-hero.com/api/plants"
-// );
-
-function App() {
-// const marksData = use(userPromise);
-// console.log(marksData.data.plants)
-// const allData = marksData.data.plants;
-
-
- const  records  = useLoaderData();
-
-
-
- const allData = records.plants;
-
+const App = () => {
   return (
-    <>
-      <div className="mx-auto">
-        <PlanCard allData={allData}></PlanCard>
-      </div>
-    </>
+    <div>
+      <h3>Hello Bangladesh</h3>
+    </div>
   );
-}
+};
 
-export default App
+export default App;
